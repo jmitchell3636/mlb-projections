@@ -12,3 +12,5 @@ Built entirely from public data:
 - [Baseball Savant](https://baseballsavant.mlb.com) / Statcast, © MLB Advanced Media, used for non-commercial analysis
 
 This repository contains only the published page. The projections were frozen on October 14, 2026, before the 2027 season; the commit history shows any later change.
+
+This is an independent project, not affiliated with or endorsed by Major League Baseball.
